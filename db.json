@@ -1,0 +1,68 @@
+{
+  "students": [
+    {
+      "name": "مصطفي يحيي جاد",
+      "age": "24",
+      "major": "Voluptatem id solut",
+      "level": "2",
+      "id": "1"
+    },
+    {
+      "name": "Lacota Harvey",
+      "age": "24",
+      "major": "Quam quae aliquam po",
+      "level": "Dolore cupiditate do",
+      "id": "2"
+    },
+    {
+      "name": "Regan Hammond",
+      "age": "87",
+      "major": "In voluptate dolores",
+      "level": "Excepteur esse paria",
+      "id": "RjJEwr2WESQ"
+    },
+    {
+      "name": "Regan Hammond",
+      "age": "87",
+      "major": "In voluptate dolores",
+      "level": "Excepteur esse paria",
+      "id": "tZM7IwrYKsU"
+    },
+    {
+      "name": "Regan Hammond",
+      "age": "87",
+      "major": "In voluptate dolores",
+      "level": "Excepteur esse paria",
+      "id": "_9LbRKbXY4s"
+    },
+    {
+      "name": "Latifah Valenzuela",
+      "age": "35",
+      "major": "Voluptatem id solut",
+      "level": "Possimus voluptatem",
+      "id": "mZ5td3jV9-M"
+    },
+    {
+      "name": "Latifah Valenzuela",
+      "age": "35",
+      "major": "Voluptatem id solut",
+      "level": "Possimus voluptatem",
+      "id": "mfmT-QyeiJ8"
+    },
+    {
+      "name": "Latifah Valenzuela",
+      "age": "35",
+      "major": "Voluptatem id solut",
+      "level": "Possimus voluptatem",
+      "id": "unB33gqt138"
+    },
+    {
+      "name": "Eric Waters",
+      "age": "22",
+      "major": "Architecto iusto ut ",
+      "level": "Dolorem mollit simil",
+      "id": "dqs2LCvSMA0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
